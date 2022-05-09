@@ -1,0 +1,1 @@
+Deze pagina laat de ideeën en de concepten zien van blok tech.
