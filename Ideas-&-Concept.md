@@ -7,3 +7,4 @@ Hierbij heb ik nagedacht over de verschillende mogelijkheden om mensen met elkaa
 ### Concept
 In onderstaande afbeeldingen is te zien wat het concept voor de feature is waar ik aan wil werken.
 <img src="./afbeeldingen/conceptideeën.jpg" alt="plaatje van de conceptideeën gemaakt ik miro">
+
