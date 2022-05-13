@@ -13,3 +13,14 @@ De gebruiker moet:
 * Festivals/evenementen toevoegen of opslaan.
 * Kunnen zien welke festivals er in de buurt zijn.
 * Kunnen filteren om het zoeken gemakkelijker te maken.
+
+### Schermen wireframe
+Met de requirements kan ik een wireframe gaan opstellen met de schermen die nodig zijn. De schermen die nodig zijn voor de feature zijn:
+* Een login/aanmeldscherm
+* Een home scherm
+* Een profielscherm
+* Een zoekscherm voor evenementen/festivals
+* Een resultaten scherm
+* Een detailscherm van het evenement/festival
+* Een sociale pagina voor de community
+* Een pagina voor het zoeken van een locatie met kaart
