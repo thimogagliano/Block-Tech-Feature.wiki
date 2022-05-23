@@ -19,6 +19,7 @@ Met de requirements kan ik een wireframe gaan opstellen met de schermen die nodi
 * Een login/aanmeldscherm
 * Een home scherm
 * Een profielscherm
+* Een scherm voor het invullen van voorkeuren
 * Een zoekscherm voor evenementen/festivals
 * Een resultaten scherm
 * Een detailscherm van het evenement/festival
