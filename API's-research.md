@@ -1,1 +1,15 @@
-a
+## Write about what client or third party you researched and why you used specific API's for your feature.
+
+### What web API's did you find that could be implemented in your project?
+Voor het project heb ik de volgende web API's kunnen vinden die van toepassing kunnen zijn:
+* Geolocation API.
+De Geolocation API zorgt ervoor dat de gebruiker zijn/haar locatie kan delen met de webapplicatie. Hierbij wordt wel eerst toestemming gevraagd aan de gebruiker voordat de locatie wordt gedeeld. Met deze API kun je de locatie van de gebruiker ophalen om bijvoorbeeld op een kaart te tonen wat handig is voor het project. Ook kun je zo relevante informatie aan de gebruiker laten zien aan de hand van de locatie waar de gebruiker zich op dat moment bevindt.
+* 
+### What third party API's did you find that could be implemented in your project? Why did you choose your specific API? Based on documentation? Based on ease of use?
+* Open-Meteo API
+Bij het zoeken tussen de third party API's, kwam ik deze API tegen onder de lijst meer API's die gaan over het weer, weerbericht etc. Bij het kijken tussen de lijst leek het mij geen slecht idee om deze API toe te voegen in het project. Omdat het grotendeel van evenementen en festivals zich buiten bevinden met weinig overdekking, is het voor de gebruiker die evenementen en festivals wilt ontdekken wel handig om te weten of het weer ook een beetje aan de goede kant is. Dit is misschien niet een noodzakelijke API om toe te voegen, maar het kan wel een toegevoegde waarde hebben voor sommige gebruikers.
+### Did the API have exactly the data you were looking for or did you need to combine multiple API calls?
+Bij het fetchen van de data uit de url van open-meteo, heb ik in de console de data kunnen loggen. Deze data geeft onder anderen de temperatuur weer van de dagen gedurende het aantal uren tot een dag of 5-7 in de toekomst. Er zijn ook opties om meerdere datasoorten op de site van open-meteo aan te vinken waarna deze in de url worden gestopt om zo de data te kunnen verzamelen. Ik heb het nog niet voor elkaar gekregen om deze data mooi in de HTML weer te geven.
+### How does the web API work?
+* De Geolocation web API wordt opgeroepen via <code>navigator.geolocation</code>, waarna de browser de gebruiker toestemming vraagt om de locatie van de gebruiker te gebruiken. Hierna gebruikt de browser de best mogelijke middelen in het apparaat om deze gegevens te achterhalen. Met <code>Geolocation.getCurrentPosition()</code> kan de locatie van het apparaat worden opgevraagd. Met <code>Geolocation.watchPosition()</code> wordt een handler functie geregistreerd waarbij de functie automatisch wordt opgeroepen wanneer de locatie van het apparaat veranderd waarbij de nieuwe locatie wordt terruggestuurd.
+### If you are using a third-party API how does it work? Do you need extensive authentication to interact with it?
