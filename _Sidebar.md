@@ -1,0 +1,28 @@
+# Concept
+* Ideas & Concept
+* Target Audience
+* Job Stories
+* Requirements
+* Design & Styling
+* Interface
+
+# Configuration
+* Version Control
+* Local Dev Environment
+* Linters and Standards
+* Deployment
+
+# Server-side
+* Templating engine
+* Application structure
+* Database structure
+
+# Cliënt-side
+* Progressive Enhancement
+* API's research
+* Client-side Component
+
+# Meta
+* Feedback
+* Process
+* Resources
