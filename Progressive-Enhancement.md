@@ -5,6 +5,7 @@ Een progressive enhancement is een toevoeging in je code die kan voorkomen dat e
 ### Voorbeelden progressive enhancements vanuit onderzoek
 * Bij de meeste websites lijkt het alsof er geen javascript is uitgezet. De look & feel van de website zijn nagenoeg hetzelfde. Wel is het duidelijk dat er geen animaties worden toegepast bij bijvoorbeeld het hoveren of dat het aanklikken van elementen niet meer werkt zoals de video's op de website van Netflix. Hierbij zorgen de CSS en de HTML ervoor dat de website niet volledig uit elkaar valt maar het uiteindelijke doel van de pagina wel wegvalt, namelijk het bekijken van series/films.
 * Op de website van booking.com, kun je invullen waar je naartoe wilt waarna je bestemmingen in Nederland als opties krijgt te zien. Wanneer je de javascript uitschakelt, kun je alsnog een bestemming invullen en opzoeken waarna je hotels en accommodaties te zien krijgt. Hierbij valt er een stukje gebruiksgemak weg, maar de website blijft wel goed werken.
+* Ook gebruiken veel websites een auto complete zoals bijvoorbeeld de website van Booking.com dat ook doet. Hierbij weet de gebruiker dat de optie waar ze naar zoeken beschikbaar is en ze er eventueel ook direct op kunnen klikken. Deze functie is dan alleen wel uitgeschakeld wanneer Javascript in de browser ook is uitgeschakeld.
 
 
 ### Ideeën voor toevoeging progressive enhancement in feature
