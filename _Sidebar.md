@@ -1,6 +1,6 @@
 # Concept
 * [Ideas & Concept](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Ideas-&-Concept)
-* Target Audience
+* [Target Audience](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Target-Audience)
 * Job Stories
 * Requirements
 * Design & Styling
