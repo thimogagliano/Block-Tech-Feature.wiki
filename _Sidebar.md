@@ -19,7 +19,7 @@
 
 # Cliënt-side
 * [Progressive Enhancement](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Progressive-Enhancement)
-* API's research
+* [API's research](https://github.com/thimogagliano/Block-Tech-Feature/wiki/API's-research)
 * Client-side Component
 
 # Meta
