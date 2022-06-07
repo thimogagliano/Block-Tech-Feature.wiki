@@ -18,7 +18,7 @@
 * Database structure
 
 # Cliënt-side
-* Progressive Enhancement
+* [Progressive Enhancement](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Progressive-Enhancement)
 * API's research
 * Client-side Component
 
