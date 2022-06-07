@@ -1,5 +1,5 @@
 # Concept
-* Ideas & Concept
+* [Ideas & Concept](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Ideas-&-Concept)
 * Target Audience
 * Job Stories
 * Requirements
