@@ -4,7 +4,7 @@
 * [Job Stories](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Job-Stories)
 * [Requirements](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Requierements)
 * [Design & Styling](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Design-&-Styling)
-* Interface
+* [Interface](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Interface)
 
 # Configuration
 * Version Control
