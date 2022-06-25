@@ -1,34 +1,34 @@
 # Concept
-* [Ideas & Concept](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Ideas-&-Concept)
-* [Target Audience](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Target-Audience)
-* [Job Stories](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Job-Stories)
-* [Requirements](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Requierements)
-* [Design & Styling](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Design-&-Styling)
-* [Interface](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Interface)
+* :bulb: [Ideas & Concept](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Ideas-&-Concept)
+* :briefcase: [Target Audience](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Target-Audience)
+* :iphone: [Job Stories](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Job-Stories)
+* :clipboard: [Requirements](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Requierements)
+* :screen: [Interface](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Interface)
+* :art: [Design & Styling](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Design-&-Styling)
 
 ***
 
 
-# Configuration
-* Version Control
-* Local Dev Environment
-* Linters and Standards
-* Deployment
+# :wrench: Configuration
+* :watch: Version Control
+* :open_file_folder: Local Dev Environment
+* :bookmark_tabs: Linters and Standards
+* :satellite: Deployment
 
 ***
 
 
-# Server-side
-* Templating engine
-* Application structure
-* Database structure
+# :man_technologist: Server-side
+* :hammer: Templating engine
+* :file_cabinet: Application structure
+* :card_file_box: Database structure
 
 ***
 
 
 # Cliënt-side
-* [Progressive Enhancement](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Progressive-Enhancement)
-* [API's research](https://github.com/thimogagliano/Block-Tech-Feature/wiki/API's-research)
+* :chart: [Progressive Enhancement](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Progressive-Enhancement)
+* :mag: [API's research](https://github.com/thimogagliano/Block-Tech-Feature/wiki/API's-research)
 * Client-side Component
 
 ***
