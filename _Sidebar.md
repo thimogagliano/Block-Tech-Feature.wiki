@@ -3,7 +3,7 @@
 * :briefcase: [Target Audience](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Target-Audience)
 * :iphone: [Job Stories](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Job-Stories)
 * :clipboard: [Requirements](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Requierements)
-* :screen: [Interface](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Interface)
+* :computer: [Interface](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Interface)
 * :art: [Design & Styling](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Design-&-Styling)
 
 ***
