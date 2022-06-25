@@ -6,6 +6,9 @@
 * [Design & Styling](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Design-&-Styling)
 * [Interface](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Interface)
 
+***
+
+
 # Configuration
 * Version Control
 * Local Dev Environment
