@@ -13,19 +13,11 @@ Om duidelijk te maken waar de matching applicatie aan moet voldoen, kunnen job s
 * Wanneer de gebruiker wil zoeken naar een evenement wat bij hem/haar past, wil de gebruiker na het zoeken kunnen filteren, zodat de gebruiker gemakkelijker kan zoeken.
 
 
-### Job story voor de Requirements list
-
-Om een Requirements list te maken heb ik gekozen om de volgende job story eruit te pakken:
-* Wanneer de gebruiker naar een evenement wil zoeken, wil de gebruiker voorkeuren kunnen invullen, zodat de gebruiker een evenement kan vinden wat bij hem/haar past.
-
-Ik heb deze job story gekozen omdat ik ook gebruikers wil aanspreken die nog geen ervaring hebben met festivals en evenementen. De gebruikers kunnen zo hun voorkeuren aan muziek invullen waarbij de gebruikers te zien krijgen waar ze naartoe kunnen gaan. Tevens kunnen gebruikers die al wel ervaring met festivals en evenementen hebben de applicatie ook gebruiken om evenementen voor hun op te zoeken.
-
-
 ### Features van andere matching applicaties
 
 Om goed te kunnen bepalen welke features(s) ik in de matching applicatie wil toepassen heb ik ook gekeken naar de features die andere soortgelijke matching applicaties gebruiken.
 
-* Festival fans - festival agenda
+#### Festival fans - festival agenda
 ![fedtival-fans](https://user-images.githubusercontent.com/94388546/175771015-dc5bd58e-e583-4862-b04c-4eda16c4a185.jpg)
 
 Op de website van Festival fans: https://festivalfans.nl/agenda/, is het mogelijk om een agenda te bekijken waarbij je kunt opzoeken welke festivals er in de toekomst aankomen. De website gebruikt standaard de huidige datum waarna het vanaf die datum festivals en evenementen laat zien. Ook is het mogelijk om zelf te zoeken naar een festival met de volgende opties: 
@@ -35,7 +27,7 @@ Op de website van Festival fans: https://festivalfans.nl/agenda/, is het mogelij
 ![festival-locatie](https://user-images.githubusercontent.com/94388546/175771042-9f179e9b-a8aa-46bc-9b3b-3b57a248cbf4.jpg)
 
 
-* Follow the beat - agenda
+#### Follow the beat - agenda
 ![ftbeat](https://user-images.githubusercontent.com/94388546/175771104-89e258f2-88e9-4c58-a71a-7ca287bbaf27.jpg)
 
 De website van Follow the beat: https://followthebeat.nl/agenda, lijkt ook op de website van Festival fans. Er is de mogelijkheid om direct te zoeken naar een evenement als je weet waar je naar zoekt en als je verder naar beneden scrollt kun je ook specifieke opties invullen voor het zoeken. Daarbij laat deze website ook automatisch festivals zien vanaf de huidige datum.
@@ -46,6 +38,17 @@ Wat ik fijn vind aan deze website is dat de opties voor het zoeken naar een fest
 ![ftbeat-opties](https://user-images.githubusercontent.com/94388546/175771226-7b9155e1-f4b9-47b8-a47e-6e18432d205f.jpg)
 ![ftbeat-plaats](https://user-images.githubusercontent.com/94388546/175771229-d352d2f4-b16a-498d-8507-435f996ebfb1.jpg)
 ![ftbeat-soort](https://user-images.githubusercontent.com/94388546/175771232-b7048f49-7f83-4785-8391-e9eace3ae820.jpg)
+
+
+### Job story voor de Requirements list
+
+Om een Requirements list te maken heb ik gekozen om de volgende job story eruit te pakken:
+* Wanneer de gebruiker naar een evenement wil zoeken, wil de gebruiker voorkeuren kunnen invullen, zodat de gebruiker een evenement kan vinden wat bij hem/haar past.
+
+Ik heb deze job story gekozen omdat ik ook gebruikers wil aanspreken die nog geen ervaring hebben met festivals en evenementen. De gebruikers kunnen zo hun voorkeuren aan muziek invullen waarbij de gebruikers te zien krijgen waar ze naartoe kunnen gaan. Tevens kunnen gebruikers die al wel ervaring met festivals en evenementen hebben de applicatie ook gebruiken om evenementen voor hun op te zoeken.
+
+
+
 
 
 
