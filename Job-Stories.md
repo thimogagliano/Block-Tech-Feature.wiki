@@ -1,6 +1,6 @@
-Om de behoeften van de gebruikers duidelijker te maken kunnen job stories worden opgesteld.
+## De job stories
 
-### De job stories
+Om duidelijk te maken waar de matching applicatie aan moet voldoen, kunnen job stories worden opgesteld die de behoeften van de gebruiker met zich meebrengen.
 
 * Wanneer de gebruiker naar een evenement wil gaan, wil de gebruiker kunnen zoeken naar wat hij/zij leuk vind, zodat de gebruiker het een leuk evenement zal gaan vinden.
 
@@ -17,5 +17,23 @@ Om de behoeften van de gebruikers duidelijker te maken kunnen job stories worden
 
 Om een Requirements list te maken heb ik gekozen om de volgende job story eruit te pakken:
 * Wanneer de gebruiker naar een evenement wil zoeken, wil de gebruiker voorkeuren kunnen invullen, zodat de gebruiker een evenement kan vinden wat bij hem/haar past.
+
+Ik heb deze job story gekozen omdat ik ook gebruikers wil aanspreken die nog geen ervaring hebben met festivals en evenementen. De gebruikers kunnen zo hun voorkeuren aan muziek invullen waarbij de gebruikers te zien krijgen waar ze naartoe kunnen gaan. Tevens kunnen gebruikers die al wel ervaring met festivals en evenementen hebben de applicatie ook gebruiken om evenementen voor hun op te zoeken.
+
+
+### Features van andere matching applicaties
+
+Om goed te kunne bepalen welke features(s) ik in de matching applicatie wil toepassen heb ik ook gekeken naar de features die andere soortgelijke matching applicaties gebruiken.
+
+* Festival fans - festival agenda
+![fedtival-fans](https://user-images.githubusercontent.com/94388546/175771015-dc5bd58e-e583-4862-b04c-4eda16c4a185.jpg)
+
+Op de website van Festival fans: https://festivalfans.nl/agenda/, is het mogelijk om een agenda te bekijken waarbij je kunt opzoeken welke festivals er in de toekomst aankomen. De website gebruikt standaard de huidige datum waarna het vanaf die datum festivals en evenementen laat zien. Ook is het mogelijk om zelf te zoeken naar een festival met de volgende opties: 
+![festival-datum](https://user-images.githubusercontent.com/94388546/175771033-b5ad3ba8-3113-4f72-9eb2-e5d7e0bbbb05.jpg)
+![festival-genre](https://user-images.githubusercontent.com/94388546/175771037-344b52e5-efac-4235-a5a2-37346cb03043.jpg)
+![festival-locatie](https://user-images.githubusercontent.com/94388546/175771042-9f179e9b-a8aa-46bc-9b3b-3b57a248cbf4.jpg)
+
+
+
 
 
