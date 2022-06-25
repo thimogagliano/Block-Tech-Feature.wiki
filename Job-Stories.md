@@ -29,6 +29,7 @@ Om goed te kunne bepalen welke features(s) ik in de matching applicatie wil toep
 ![fedtival-fans](https://user-images.githubusercontent.com/94388546/175771015-dc5bd58e-e583-4862-b04c-4eda16c4a185.jpg)
 
 Op de website van Festival fans: https://festivalfans.nl/agenda/, is het mogelijk om een agenda te bekijken waarbij je kunt opzoeken welke festivals er in de toekomst aankomen. De website gebruikt standaard de huidige datum waarna het vanaf die datum festivals en evenementen laat zien. Ook is het mogelijk om zelf te zoeken naar een festival met de volgende opties: 
+
 ![festival-datum](https://user-images.githubusercontent.com/94388546/175771033-b5ad3ba8-3113-4f72-9eb2-e5d7e0bbbb05.jpg)
 ![festival-genre](https://user-images.githubusercontent.com/94388546/175771037-344b52e5-efac-4235-a5a2-37346cb03043.jpg)
 ![festival-locatie](https://user-images.githubusercontent.com/94388546/175771042-9f179e9b-a8aa-46bc-9b3b-3b57a248cbf4.jpg)
