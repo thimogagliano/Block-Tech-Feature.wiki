@@ -20,6 +20,7 @@ Dit vind ik features die een goede extra toevoeging zijn in de applicatie.
 De gebruiker moet:
 * Festivals/evenementen toevoegen of opslaan in een persoonlijke lijst.
 * Kunnen filteren om het zoeken gemakkelijker te maken.
+* Een lijst met toekomstige festivals en evenementen aangeboden krijgen bij het laden van de pagina.
 
 ### Could haves
 Dit vind ik features die leuk zijn om toe te voegen als kers op de taart wanneer er voldoende tijd is.
