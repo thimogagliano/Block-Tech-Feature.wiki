@@ -33,7 +33,7 @@ Op de website van Festival fans: https://festivalfans.nl/agenda/, is het mogelij
 De website van Follow the beat: https://followthebeat.nl/agenda, lijkt ook op de website van Festival fans. Er is de mogelijkheid om direct te zoeken naar een evenement als je weet waar je naar zoekt en als je verder naar beneden scrollt kun je ook specifieke opties invullen voor het zoeken. Daarbij laat deze website ook automatisch festivals zien vanaf de huidige datum.
 ![ftbeat-resultaten](https://user-images.githubusercontent.com/94388546/175771217-378a94f1-338e-4589-888a-8bd935983eb8.jpg)
 
-Wat ik fijn vind aan deze website is dat de opties voor het zoeken naar een festival uitgebreider zijn en meer gebruiker gericht. Zo kun je ook het soort evenement selecteren en een minimale eindtijd instellen. Deze opties zijn hieronder te vinden.
+Wat ik fijn vind aan deze website is dat de opties voor het zoeken naar een festival uitgebreider zijn en meer gebruiker gericht. Zo kun je ook het soort evenement selecteren en een minimale eindtijd instellen. Wat er voor mij uitsprong was de optie om bij de locatie je eigen locatie te gebruiken wat je direct een indruk kan geven wat er in de buurt beschikbaar is. Deze opties zijn hieronder te vinden.
 
 ![ftbeat-opties](https://user-images.githubusercontent.com/94388546/175771226-7b9155e1-f4b9-47b8-a47e-6e18432d205f.jpg)
 ![ftbeat-plaats](https://user-images.githubusercontent.com/94388546/175771229-d352d2f4-b16a-498d-8507-435f996ebfb1.jpg)
@@ -45,7 +45,8 @@ Wat ik fijn vind aan deze website is dat de opties voor het zoeken naar een fest
 Om een Requirements list te maken heb ik gekozen om de volgende job story eruit te pakken:
 * Wanneer de gebruiker naar een evenement wil zoeken, wil de gebruiker voorkeuren kunnen invullen, zodat de gebruiker een evenement kan vinden wat bij hem/haar past.
 
-Ik heb deze job story gekozen omdat ik ook gebruikers wil aanspreken die nog geen ervaring hebben met festivals en evenementen. De gebruikers kunnen zo hun voorkeuren aan muziek invullen waarbij de gebruikers te zien krijgen waar ze naartoe kunnen gaan. Tevens kunnen gebruikers die al wel ervaring met festivals en evenementen hebben de applicatie ook gebruiken om evenementen voor hun op te zoeken.
+Ik heb deze job story gekozen omdat ik ook gebruikers wil aanspreken die nog geen ervaring hebben met festivals en evenementen. De gebruikers kunnen zo hun voorkeuren aan muziek invullen waarbij de gebruikers te zien krijgen waar ze naartoe kunnen gaan. Dit kwam ik ook tegen bij het onderzoek naar andere applicaties met nadruk op de website van Follow the beat waarbij de opties uitgebreid en nuttig zijn voor de gebruiker. Tevens kunnen gebruikers die al wel ervaring met festivals en evenementen hebben de applicatie ook gebruiken om evenementen voor hun op te zoeken.
+
 
 
 
