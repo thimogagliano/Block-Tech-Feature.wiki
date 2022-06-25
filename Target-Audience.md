@@ -1,5 +1,7 @@
-### De doelgroep
+## De doelgroep
 De doelgroep van deze feature bestaat uit best een brede groep personen. Omdat mensen over het algemeen veel van muziek houden is het mogelijk dat alle typen mensen de feature zullen gebruiken. Om de doelgroep duidelijk te maken is het handig om te kijken naar meerdere factoren zoals de voorkeuren van de gebruikers.
+
+### Wie is de gebruiker?
 
 De doelgroep bij het concept zal voornamelijk bestaan uit mensen die:
 * Liefhebbers zijn van evenementen.
