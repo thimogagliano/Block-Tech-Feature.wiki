@@ -10,6 +10,11 @@ Binnen deze branches werk ik aan het desbetreffende onderdeel waarna ik deze pus
 
 ### Commits
 
-Om mijn commits naar GitHub goed te laten verlopen, heb ik voor deze handeling de 'GitHub Desktop' gedownload wat een visuele weergave is van de commands die in de terminal in te voeren zijn. 
+Om mijn commits naar GitHub goed te laten verlopen, heb ik voor deze handeling de 'GitHub Desktop' gedownload wat een visuele weergave is van de commands die in de terminal in te voeren zijn. De interface van GitHub Desktop is hieronder te zien:
+![github-desktop](https://user-images.githubusercontent.com/94388546/175812462-3778e129-ce57-4606-9505-12ca347ec156.jpg)
 
+In GitHub Desktop zijn de commands die in te voeren zijn in de terminal visueel weergegeven. De commands die zoal worden weergegeven bestaan uit:
+* Het lokaal clonen van een GitHub repo via Github > code > Code > Open with GitHub Desktop, terminal: `git clone 'bijvoorbeeld HTTPS' https://github.com/cmda-bt/pt-course-21-22.git`
+* Het veranderen van branch, terminal: `git checkout 'branch-name`
+* Het committen van code naar de respectievelijke branch, terminal: `git commit
 ## Gebruik van GitHub
