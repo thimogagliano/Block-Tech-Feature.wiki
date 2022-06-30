@@ -13,7 +13,7 @@
 * :watch: [Version Control](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Version-Control)
 * :open_file_folder: [Local Dev Environment](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Local-Dev-Environment)
 * :bookmark_tabs: [Linters and Standards](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Linters-and-Standards)
-* :satellite: Deployment
+* :satellite: [Deployment](https://github.com/thimogagliano/Block-Tech-Feature/wiki/_new)
 
 ***
 
