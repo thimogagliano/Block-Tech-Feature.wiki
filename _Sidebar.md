@@ -20,7 +20,7 @@
 
 # :man_technologist: Server-side
 * :hammer: [Templating engine](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Templating-engine)
-* :file_cabinet: Application structure
+* :file_cabinet: [Application structure](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Application-structure)
 * :card_file_box: Database structure
 
 ***
