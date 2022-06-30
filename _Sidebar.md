@@ -29,7 +29,7 @@
 # Cliënt-side
 * :chart: [Progressive Enhancement](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Progressive-Enhancement)
 * :mag: [API's research](https://github.com/thimogagliano/Block-Tech-Feature/wiki/API's-research)
-* Client-side Component
+* [Client-side Component](https://github.com/thimogagliano/Block-Tech-Feature/wiki/Client-side-Component)
 
 ***
 
